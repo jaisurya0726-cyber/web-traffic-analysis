@@ -1,0 +1,6 @@
+{
+  "name": "Meridian — Web Traffic Analytics",
+  "description": "Analyse web_sessions.csv and page_views.csv traffic data to measure monthly engagement, map visitor journeys, compare mobile vs desktop behaviour, and export Google Docs-ready reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
